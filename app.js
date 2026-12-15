@@ -249,7 +249,7 @@
     const lastExportText = store.lastExport ? `上次匯出：${fmtDate(store.lastExport)}。` : '還沒有匯出過。';
     mount(h('div', null,
       backupBanner,
-      h('div', { class: 'hero' }, h('h1', null, 'Java 物件導向程式設計 期中練習'),
+      h('div', { class: 'hero' }, h('h1', null, 'Java 物件導向程式設計 期末練習'),
         h('p', null, `老師公布的題庫共 ${Q.length} 題，已依主題分類。選一個範圍開始練習，答錯的題目會自動進錯題本。`)),
       h('div', { class: 'grid' },
         h('div', null,
